@@ -5,3 +5,4 @@ int=9
 new commit
 ok
 fine
+test case
