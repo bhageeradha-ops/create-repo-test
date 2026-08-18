@@ -6,3 +6,4 @@ new commit
 ok
 fine
 test case
+ok
